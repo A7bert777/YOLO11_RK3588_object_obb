@@ -27,7 +27,7 @@
 
 #include <set>
 #include <vector>
-#define LABEL_NALE_TXT_PATH "/home/firefly/rknn_play/YOLO11_RK3588_object_obb/model/carobb,txt"
+#define LABEL_NALE_TXT_PATH "/home/firefly/rknn_play/YOLO11_RK3588_object_obb/model/carobb.txt"
 
 static char *labels[OBJ_CLASS_NUM];
 
