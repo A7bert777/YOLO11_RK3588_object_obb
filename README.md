@@ -1,6 +1,6 @@
 # YOLO11_RK3588_object_obb
 
-CSDN地址：[【YOLOv8-obb部署至RK3588】模型训练→转换RKNN→开发板部署](https://blog.csdn.net/A_l_b_ert/article/details/149288763?spm=1001.2014.3001.5501)
+CSDN地址：[【YOLO11-obb部署至RK3588】模型训练→转换RKNN→开发板部署](https://blog.csdn.net/A_l_b_ert/article/details/153738229?sharetype=blogdetail&sharerId=153738229&sharerefer=PC&sharesource=A_l_b_ert&spm=1011.2480.3001.8118)
 
 QQ咨询（not free）：2506245294
 
